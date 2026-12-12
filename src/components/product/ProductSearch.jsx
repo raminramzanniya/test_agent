@@ -6,7 +6,7 @@ import { clearRecentSearch, removeSelectedRecent, setTextFilter } from '@/redux/
 
 const ProductSearch = () => {
   const history = useHistory();
-
+//chevk
   const {
     productsLength, filter, products, isLoading
   } = useSelector((state) => ({

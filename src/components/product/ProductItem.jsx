@@ -17,7 +17,9 @@ const ProductItem = ({ product, isItemOnBasket, addToBasket }) => {
     }
   };
 //اسا
-  const itemOnBasket = isItemOnBasket ? isItemOnBasket(product.id) : false;
+
+//فثسف
+const itemOnBasket = isItemOnBasket ? isItemOnBasket(product.id) : false;
 
   const handleAddToBasket = () => {
     if (addToBasket) addToBasket({ ...product, selectedSize: product.sizes[0] });
