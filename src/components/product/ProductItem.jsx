@@ -16,9 +16,6 @@ const ProductItem = ({ product, isItemOnBasket, addToBasket }) => {
       history.push(`/product/${product.id}`);
     }
   };
-//اسا
-
-//فثسف
 const itemOnBasket = isItemOnBasket ? isItemOnBasket(product.id) : false;
 
   const handleAddToBasket = () => {
