@@ -1,15 +1,13 @@
 import PropType from 'prop-types';
 import React from 'react';
-// test
-// test
-// test
 const Badge = ({ count, children }) => (
   <div className="badge">
     {children}
     {count >= 1 && <span className="badge-count">{count}</span>}
   </div>
 );
-console.log("first")
+
+console.log("2")
 Badge.propTypes = {
   count: PropType.number.isRequired,
   children: PropType.oneOfType([
