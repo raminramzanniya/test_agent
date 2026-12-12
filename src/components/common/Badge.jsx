@@ -7,7 +7,7 @@ const Badge = ({ count, children }) => (
     {count >= 1 && <span className="badge-count">{count}</span>}
   </div>
 );
-
+console.log("first")
 Badge.propTypes = {
   count: PropType.number.isRequired,
   children: PropType.oneOfType([
