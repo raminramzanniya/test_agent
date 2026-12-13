@@ -8,7 +8,7 @@ import { useHistory } from 'react-router-dom';
 
 const ProductItem = ({ product, isItemOnBasket, addToBasket }) => {
   const history = useHistory();
-
+// test for n8n
   const onClickItem = () => {
     if (!product) return;
 
