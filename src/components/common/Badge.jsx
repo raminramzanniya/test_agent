@@ -7,6 +7,7 @@ const Badge = ({ count, children }) => (
   </div>
 );
 console.log("86")
+console.log("87")
 Badge.propTypes = {
   count: PropType.number.isRequired,
   children: PropType.oneOfType([
