@@ -3,10 +3,9 @@ import React, { useEffect, useRef } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { useHistory } from 'react-router-dom';
 import { clearRecentSearch, removeSelectedRecent, setTextFilter } from '@/redux/actions/filterActions';
-// test
+
 const ProductSearch = () => {
   const history = useHistory();
-
   const {
     productsLength, filter, products, isLoading
   } = useSelector((state) => ({
